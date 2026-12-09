@@ -1,0 +1,16 @@
+{
+    "topic": "awtrixng",
+    "republish_s": 300,
+    "poll_s": 30,
+    "api_key": "",
+    "loglevel": "INFO",
+    "discovery": true,
+    "mqtt_host": "",
+    "mqtt_port": 0,
+    "mqtt_user": "",
+    "mqtt_pass": "",
+    "notify_defaults": {"durationMs": 8000},
+    "icon_autosync": true,
+    "devices": [],
+    "apps": []
+}

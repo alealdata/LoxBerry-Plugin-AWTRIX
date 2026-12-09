@@ -1,0 +1,8 @@
+#!/bin/bash
+# Runs as root on uninstall
+PFOLDER=${3:-awtrixng}
+LBHOME=${5:-$LBHOMEDIR}
+LBHOMEDIR="$LBHOME" bash "$LBHOME/bin/plugins/$PFOLDER/awtrix.sh" stop 2>/dev/null
+pkill -f "plugins/$PFOLDER/awtrix.py daemon" 2>/dev/null
+echo "<OK> AWTRIX-NG-Daemon gestoppt"
+exit 0

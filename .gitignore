@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+*.pyc
+*.tmp
+Thumbs.db
+.vscode/
+update-source.txt
